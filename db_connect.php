@@ -3,7 +3,7 @@ $host = '127.0.0.1';
 $port = '3307';
 $db   = 'clinic_db';
 $user = 'root';
-$pass = 'rH36@u2t'; // IF YOU SET A PASSWORD IN XAMPP, ENTER IT HERE!
+$pass = ''; // IF YOU SET A PASSWORD IN XAMPP, ENTER IT HERE!
 $charset = 'utf8mb4';
 
 $dsn = "mysql:host=$host;port=$port;dbname=$db;charset=$charset";

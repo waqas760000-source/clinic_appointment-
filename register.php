@@ -12,7 +12,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     $stmt = $pdo->prepare("INSERT INTO users (username, password, full_name, email) VALUES (?, ?, ?, ?)");
     try {
         $stmt->execute([$username, $password, $full_name, $email]);
-        $message = "Registration successful! <a href='login.php' style='color: var(--dark-color); font-weight: bold;'>Login here</a>";
+        $message = "Registration successful! <a href='login.php' style='color: var(--primary-dark); font-weight: bold;'>Login here</a>";
     } catch (Exception $e) {
         $error = "Error: Username or email might already exist.";
     }
@@ -40,8 +40,8 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             <h2>Create an Account</h2>
             <p style="text-align: center; color: #64748b; margin-bottom: 20px;">Join us to easily manage your clinic appointments.</p>
             
-            <?php if($message) echo "<div class='alert alert-success'>$message</div>"; ?>
-            <?php if($error) echo "<div class='alert alert-error'>$error</div>"; ?>
+            <?php if($message) echo "<div class='alert alert-success'>" . $message . "</div>"; ?>
+            <?php if($error) echo "<div class='alert alert-error'>" . htmlspecialchars($error) . "</div>"; ?>
             
             <form name="regForm" action="register.php" method="post">
                 <div class="form-group">
@@ -62,7 +62,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
                 </div>
                 <button type="submit" class="btn">Register</button>
             </form>
-            <p style="text-align: center; margin-top: 20px;">Already have an account? <a href="login.php" style="color: var(--primary-color);">Login here</a></p>
+            <p style="text-align: center; margin-top: 20px;">Already have an account? <a href="login.php" style="color: var(--primary);">Login here</a></p>
         </div>
     </div>
     <footer>

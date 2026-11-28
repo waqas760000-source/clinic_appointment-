@@ -64,7 +64,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         <div class="content-box">
             <h2>Edit Appointment with Dr. <?php echo htmlspecialchars($appointment['doctor_name']); ?></h2>
             
-            <?php if($error) echo "<div class='alert alert-error'>$error</div>"; ?>
+            <?php if($error) echo "<div class='alert alert-error'>" . htmlspecialchars($error) . "</div>"; ?>
             
             <form name="bookForm" action="edit_appointment.php?id=<?php echo $app_id; ?>" method="post">
                 <div class="form-group">

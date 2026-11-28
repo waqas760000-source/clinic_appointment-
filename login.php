@@ -43,7 +43,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             <h2>User Login</h2>
             <p style="text-align: center; color: #64748b; margin-bottom: 20px;">Welcome back! Please login to your account.</p>
             
-            <?php if($error) echo "<div class='alert alert-error'>$error</div>"; ?>
+            <?php if($error) echo "<div class='alert alert-error'>" . htmlspecialchars($error) . "</div>"; ?>
             
             <form name="loginForm" action="login.php" method="post">
                 <div class="form-group">
@@ -56,7 +56,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
                 </div>
                 <button type="submit" class="btn">Login</button>
             </form>
-            <p style="text-align: center; margin-top: 20px;">Don't have an account? <a href="register.php" style="color: var(--primary-color);">Register here</a></p>
+            <p style="text-align: center; margin-top: 20px;">Don't have an account? <a href="register.php" style="color: var(--primary);">Register here</a></p>
         </div>
     </div>
     <footer>

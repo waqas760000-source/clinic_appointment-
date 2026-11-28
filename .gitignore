@@ -1,0 +1,17 @@
+# IDE & OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+Thumbs.db
+.DS_Store
+
+# Environment / secrets
+.env
+*.env
+
+# Duplicates / temp
+clinic_appointment_project/
+clinic_appointment-/
+Source_Code_For_Document.txt
