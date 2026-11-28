@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # City Clinic - Appointment Management System
 
 A full-stack web application for managing clinic appointments, built with **PHP**, **MySQL**, **HTML/CSS**, and **JavaScript**.
@@ -58,3 +59,6 @@ A full-stack web application for managing clinic appointments, built with **PHP*
 | Home Page | Doctor Directory | Appointments |
 |-----------|-----------------|-------------|
 | ![Home](images/hero-banner.jpg) | ![Doctors](images/doctor-consultation.jpg) | ![Appointments](images/appointment-confirmation.jpg) |
+=======
+# clinic_appointment-
+>>>>>>> 4713e653efdc60db3de3a9c10d1468103024f386
